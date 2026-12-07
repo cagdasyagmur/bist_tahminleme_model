@@ -1,0 +1,199 @@
+{
+  "feature_names": [
+    "Gunluk_Getiri_Clean",
+    "Getiri_Lag_1",
+    "Getiri_Lag_2",
+    "Getiri_Lag_3",
+    "Getiri_Lag_4",
+    "Kumulatif_5G_Getiri",
+    "Fiyat_SMA5_Orani",
+    "Oynaklik_5G",
+    "Hacim_Orani_5G",
+    "Kumulatif_5G_Hacim_Degisimi",
+    "Gun_Ici_Marj",
+    "Olay_Flag",
+    "Banka_Adi_GARANTİ BBVA",
+    "Banka_Adi_QNB FİNANSBANK",
+    "Banka_Adi_YAPI KREDİ",
+    "Banka_Adi_İŞ BANKASI",
+    "Dönem_Sonbahar",
+    "Dönem_Yaz",
+    "Dönem_İlkbahar"
+  ],
+  "classes": [
+    "AL",
+    "BEKLE",
+    "BEKLE (RISK)",
+    "SAT",
+    "VERİ YETERSİZ"
+  ],
+  "defaults": {
+    "Gunluk_Getiri_Clean": 0.0,
+    "Getiri_Lag_1": 0.0,
+    "Getiri_Lag_2": 0.0,
+    "Getiri_Lag_3": 0.0,
+    "Getiri_Lag_4": 0.0,
+    "Kumulatif_5G_Getiri": 0.0020000180001619183,
+    "Fiyat_SMA5_Orani": 0.0020000180001619183,
+    "Oynaklik_5G": 0.021594351306893664,
+    "Hacim_Orani_5G": 0.0,
+    "Kumulatif_5G_Hacim_Degisimi": 0.0,
+    "Gun_Ici_Marj": 0.0,
+    "Olay_Flag": 0.0,
+    "Banka_Adi_GARANTİ BBVA": 0.0,
+    "Banka_Adi_QNB FİNANSBANK": 0.0,
+    "Banka_Adi_YAPI KREDİ": 0.0,
+    "Banka_Adi_İŞ BANKASI": 0.0,
+    "Dönem_Sonbahar": 0.0,
+    "Dönem_Yaz": 0.0,
+    "Dönem_İlkbahar": 0.0
+  },
+  "events": [
+    {
+      "katsayi": 0.0,
+      "etiket": "0.00 — Normal / Nötr İşlem Günü"
+    },
+    {
+      "katsayi": 3.0,
+      "etiket": "+3.00 — Garanti Hisse Satışı"
+    },
+    {
+      "katsayi": 1.0,
+      "etiket": "+1.00 — Halka Arz Çılgınlığı • TCMB Görev Değişimi"
+    },
+    {
+      "katsayi": 0.5,
+      "etiket": "+0.50 — BDDK Temettü Dağıtım Yasağı • BIST 100 Rekor Zirvesi • BIST-100 Yeni Zirve • Borsa Endeksinden İki Sıfır Atılması"
+    },
+    {
+      "katsayi": -0.5,
+      "etiket": "-0.50 — Karadeniz Sakarya Gaz Keşfi"
+    },
+    {
+      "katsayi": -1.0,
+      "etiket": "-1.00 — KKM İlanı • Londra SWAP Sıkışması"
+    },
+    {
+      "katsayi": -2.0,
+      "etiket": "-2.00 — Rahip Brunson Krizi ve Kur Şoku"
+    },
+    {
+      "katsayi": -2.5,
+      "etiket": "-2.50 — 6 Şubat Depremleri • Rusya-Ukrayna Savaşı • Vadeli Kaldıraç Çöküşü"
+    },
+    {
+      "katsayi": -3.0,
+      "etiket": "-3.00 — COVİD-19 Pandemi • TCMB Şok Görev Değişimi"
+    }
+  ],
+  "yearly_regimes": [
+    {
+      "year": 2018,
+      "count": 908,
+      "theme": "Kur ve Güven Şoku",
+      "dominant_decision": "SAT",
+      "dominant_ratio": 74.6,
+      "action_detail": "AL: 97 | SAT: 285 | RİSK: 0 (BEKLE: %56.8)",
+      "top_positive": "Oynaklik_5G (+0.0079)",
+      "top_negative": "Hacim_Orani_5G (-0.0129)",
+      "olay_flag_shap": -0.0012,
+      "events": "Rahip Brunson Krizi ve Kur Şoku • TCMB Politika Faizinin %24'e Yükseltilmesi"
+    },
+    {
+      "year": 2019,
+      "count": 996,
+      "theme": "Dezenflasyon ve Faiz İndirimleri",
+      "dominant_decision": "SAT",
+      "dominant_ratio": 78.1,
+      "action_detail": "AL: 101 | SAT: 360 | RİSK: 0 (BEKLE: %53.2)",
+      "top_positive": "Oynaklik_5G (+0.0462)",
+      "top_negative": "Gunluk_Getiri_Clean (-0.0135)",
+      "olay_flag_shap": -0.00251,
+      "events": "Londra SWAP Sıkışması"
+    },
+    {
+      "year": 2020,
+      "count": 1008,
+      "theme": "COVİD-19 ve Likidite Kaynaklı Bireysel Yatırımcı Artışı",
+      "dominant_decision": "SAT",
+      "dominant_ratio": 77.9,
+      "action_detail": "AL: 114 | SAT: 403 | RİSK: 0 (BEKLE: %47.0)",
+      "top_positive": "Oynaklik_5G (+0.0090)",
+      "top_negative": "Kumulatif_5G_Getiri (-0.0126)",
+      "olay_flag_shap": 0.00803,
+      "events": "BDDK Temettü Dağıtım Yasağı • Borsa Endeksinden İki Sıfır Atılması • COVİD-19 Pandemi (+2 olay)"
+    },
+    {
+      "year": 2021,
+      "count": 996,
+      "theme": "Para Politikası Belirsizliği ve Kur Oynaklığı",
+      "dominant_decision": "SAT",
+      "dominant_ratio": 75.0,
+      "action_detail": "AL: 142 | SAT: 425 | RİSK: 0 (BEKLE: %42.1)",
+      "top_positive": "Oynaklik_5G (+0.0610)",
+      "top_negative": "Gunluk_Getiri_Clean (-0.0152)",
+      "olay_flag_shap": 0.0003,
+      "events": "Garanti Hisse Satışı • KKM İlanı • TCMB Şok Görev Değişim (+1 olay)"
+    },
+    {
+      "year": 2022,
+      "count": 1008,
+      "theme": "Rusya-Ukrayna Savaşı, Enerji/Emtia Şoku ve KKM / Liralaşma (Kur Korumalı Mevduat)",
+      "dominant_decision": "SAT",
+      "dominant_ratio": 73.3,
+      "action_detail": "AL: 91 | SAT: 250 | RİSK: 0 (BEKLE: %62.1)",
+      "top_positive": "Dönem_İlkbahar (+0.0053)",
+      "top_negative": "Oynaklik_5G (-0.1167)",
+      "olay_flag_shap": -0.00694,
+      "events": "Rusya-Ukrayna Savaşı"
+    },
+    {
+      "year": 2023,
+      "count": 992,
+      "theme": "6 Şubat Depremleri, Seçimler ve Politika Normalleşmesi",
+      "dominant_decision": "SAT",
+      "dominant_ratio": 59.9,
+      "action_detail": "AL: 117 | SAT: 175 | RİSK: 0 (BEKLE: %65.2)",
+      "top_positive": "Olay_Flag (+0.0154)",
+      "top_negative": "Oynaklik_5G (-0.1631)",
+      "olay_flag_shap": 0.0154,
+      "events": "(TMS 29) Kararı • 6 Şubat Depremleri • Genel Seçimler (+3 olay)"
+    },
+    {
+      "year": 2024,
+      "count": 1000,
+      "theme": "Yüksek Faiz ve Dezenflasyon",
+      "dominant_decision": "SAT",
+      "dominant_ratio": 69.7,
+      "action_detail": "AL: 110 | SAT: 253 | RİSK: 0 (BEKLE: %63.7)",
+      "top_positive": "Oynaklik_5G (+0.0224)",
+      "top_negative": "Gunluk_Getiri_Clean (-0.0115)",
+      "olay_flag_shap": -0.01022,
+      "events": "BIST 100 Rekor Zirvesi • TCMB İlk Faiz İndirimi"
+    },
+    {
+      "year": 2025,
+      "count": 1004,
+      "theme": "Siyasi Risk Şoku / Muhalefet içi Olaylar",
+      "dominant_decision": "SAT",
+      "dominant_ratio": 80.7,
+      "action_detail": "AL: 95 | SAT: 396 | RİSK: 0 (BEKLE: %50.0)",
+      "top_positive": "Oynaklik_5G (+0.0261)",
+      "top_negative": "Gunluk_Getiri_Clean (-0.0137)",
+      "olay_flag_shap": -0.0096,
+      "events": "BIST-100 Yeni Zirve"
+    },
+    {
+      "year": 2026,
+      "count": 812,
+      "theme": "Fon Likiditesi ve Piyasa Kaynaklı Stres",
+      "dominant_decision": "SAT",
+      "dominant_ratio": 78.1,
+      "action_detail": "AL: 70 | SAT: 249 | RİSK: 0 (BEKLE: %58.9)",
+      "top_positive": "Dönem_Yaz (+0.0027)",
+      "top_negative": "Gunluk_Getiri_Clean (-0.0144)",
+      "olay_flag_shap": -0.01024,
+      "events": "Standart piyasa dinamikleri"
+    }
+  ]
+}
